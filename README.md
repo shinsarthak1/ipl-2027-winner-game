@@ -17,12 +17,7 @@ Click the **Change!** button to randomly reveal a team, its full name, captain, 
 
 ## Screenshots
 
-> Add a screenshot of the project here after opening it in a browser.
-
-```md
-<img width="3002" height="1726" alt="image" src="https://github.com/user-attachments/assets/8af23ff6-af87-4450-9d8b-0e453faa69d8" />
-
-```
+![IPL 2027 Game screenshot](./assets/screenshot.png)
 
 ## Tech Stack
 
@@ -77,23 +72,7 @@ The JavaScript array stores team details including:
 
 When the button is clicked, JavaScript uses `Math.random()` and `Math.floor()` to select an item from the array. It then updates the page and applies a gradient to the team card.
 
-## GitHub Pages
 
-You can host this project for free with GitHub Pages:
-
-1. Open the repository on GitHub.
-2. Select **Settings**.
-3. Select **Pages** under **Code and automation**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder.
-6. Click **Save**.
-7. Wait a few minutes and open the Pages URL shown in Settings.
-
-If the project is inside `Cohort 2/Front-End/Lecture 43`, GitHub Pages will use:
-
-```text
-https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/Cohort%202%20/Front-End/Lecture%2043/
-```
 
 ## Future Improvements
 
@@ -106,7 +85,7 @@ https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/Cohort%202%20/Front-End/Lecture%
 
 ## Author
 
-Created by **Sarthak Pramod Shinde** as part of the Sheryians Cohort 2 Front-End learning journey.
+Created by **Sarthak Pramod Shinde**
 
 ## License
 
