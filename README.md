@@ -20,7 +20,8 @@ Click the **Change!** button to randomly reveal a team, its full name, captain, 
 > Add a screenshot of the project here after opening it in a browser.
 
 ```md
-![IPL Team Selector](./screenshot.png)
+<img width="3002" height="1726" alt="image" src="https://github.com/user-attachments/assets/8af23ff6-af87-4450-9d8b-0e453faa69d8" />
+
 ```
 
 ## Tech Stack
